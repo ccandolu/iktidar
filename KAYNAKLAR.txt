@@ -1,0 +1,17 @@
+İKTİDAR V2 | Bağımsız, kurgusal siyasi kariyer oyunu. Partilerle bağlantısı yoktur.
+İl ve ilçe sınırları: HDX/OCHA Türkiye COD-AB https://data.humdata.org/dataset/cod-ab-tur
+CC BY 3.0 IGO https://creativecommons.org/licenses/by/3.0/igo/
+https://github.com/ttezer/turkiye-harita-verisi üzerinden. Oyun için sadeleştirildi ve düzleme yansıtıldı. Resmî harita değildir.
+Parti amblemleri yalnızca tanımlama amaçlıdır. Haklar ilgili sahiplerine aittir. Yeniden kullanım için lisans ve izinleri kontrol edin.
+0 https://upload.wikimedia.org/wikipedia/tr/thumb/d/d5/Adalet_ve_Kalk%C4%B1nma_Partisi_logo.png/250px-Adalet_ve_Kalk%C4%B1nma_Partisi_logo.png
+1 https://upload.wikimedia.org/wikipedia/commons/e/ef/Cumhuriyet_Halk_Partisi_Logo.svg
+2 https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Milliyet%C3%A7i_Hareket_Partisi_Logo.svg/250px-Milliyet%C3%A7i_Hareket_Partisi_Logo.svg.png
+3 https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Logo_of_Good_Party.svg/120px-Logo_of_Good_Party.svg.png
+4 https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/DEM_PART%C4%B0_LOGOSU.png/120px-DEM_PART%C4%B0_LOGOSU.png
+5 https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Yeniden_Refah_Partisi_logo.svg/120px-Yeniden_Refah_Partisi_logo.svg.png
+6 https://thumb.wikimedia.org/wikipedia/tr/thumb/9/96/Zafer_Partisi_Logo.png/250px-Zafer_Partisi_Logo.png
+7 https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Saadet_Partisi_Kare_Logo.svg/120px-Saadet_Partisi_Kare_Logo.svg.png
+8 https://upload.wikimedia.org/wikipedia/tr/thumb/7/7b/Demokrasi_ve_At%C4%B1l%C4%B1m_Partisi_Logosu_%28dikey%29.svg/120px-Demokrasi_ve_At%C4%B1l%C4%B1m_Partisi_Logosu_%28dikey%29.svg.png
+9 https://upload.wikimedia.org/wikipedia/tr/thumb/f/fd/Gelecek-logo.png/120px-Gelecek-logo.png
+10 https://upload.wikimedia.org/wikipedia/tr/thumb/7/7c/B%C3%BCy%C3%BCk_Birlik_Partisi_logo.png/120px-B%C3%BCy%C3%BCk_Birlik_Partisi_logo.png
+11 https://tip.org.tr/wp-content/uploads/2023/03/logo.png
