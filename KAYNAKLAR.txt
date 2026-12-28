@@ -15,3 +15,6 @@ Parti amblemleri yalnızca tanımlama amaçlıdır. Haklar ilgili sahiplerine ai
 9 https://upload.wikimedia.org/wikipedia/tr/thumb/f/fd/Gelecek-logo.png/120px-Gelecek-logo.png
 10 https://upload.wikimedia.org/wikipedia/tr/thumb/7/7c/B%C3%BCy%C3%BCk_Birlik_Partisi_logo.png/120px-B%C3%BCy%C3%BCk_Birlik_Partisi_logo.png
 11 https://tip.org.tr/wp-content/uploads/2023/03/logo.png
+
+V4 arazi gölgelendirmesi: Mapzen Terrain Tiles / AWS Open Data (Terrarium), SRTM ve diğer yükseklik verileri. https://registry.opendata.aws/terrain-tiles/ | https://github.com/tilezen/joerd/blob/master/docs/attribution.md
+Işık noktaları temsilîdir. Portreler ve iç mekânlar kurgusal görsel varlıklardır. Manrope, Cinzel, Inter ve Playfair Display lisansları assets klasöründedir.
